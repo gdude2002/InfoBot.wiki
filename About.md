@@ -15,4 +15,5 @@ InfoBot can be a little daunting to work with at first - but once you've played 
 Please note that InfoBot is designed for servers with only one information channel. If this doesn't work for you, let us know!
 
 ---
+
 [Home](https://github.com/gdude2002/InfoBot/wiki) | [[How it works ->|workings]]
