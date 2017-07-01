@@ -1,0 +1,55 @@
+[[&lt;- Usage|usage]] | [Home](https://github.com/gdude2002/InfoBot/wiki) | [[Sections ->|sections]]
+
+---
+
+# Commands
+
+When you're working with the bot, you will exclusively be using the commands below. Please take note of the following points when doing so:
+
+* Command arguments are split by spaces, but you can override this by including `"quotes"`. If you have an argument that includes spaces, `"you can surround it with quotes"` and the quoted part will become a single argument.
+* In the command list below, optional arguments are surrounded with `[square brackets]`, while required arguments are surrounded with `<angle brackets>`.
+
+## Using Gists for command arguments
+
+For longer commands, you may find it easier to upload some of your arguments to [GitHub Gist](https://gist.github.com).
+
+Note that you may only use one gist per command, and it must be the last argument. Each file in your gist is taken (in order) as a separate argument to the command. If you neglect to adhere to this, your request for a gist will end up in your command verbatim instead.
+
+Note that this will use the truncated content of the files you upload - if the files are larger than 1 MiB, then only the
+first MiB will be used - but Discord has a limit of 1,000 characters per message anyway, so you shouldn't hit that.
+
+Here's how it works:
+
+* Head over to [GitHub Gists](https://gist.github.com)
+* Add a file for each argument you want, in order
+* Click `Create Public Gist`
+* You will be taken to a URL that looks like this: `https://gist.github.com/{username}/{gist ID}`
+* Copy the gist ID and use it as the last argument in your command, in the form of `gist:{gist ID}`
+
+For example, if you have a section named `Freeform Text` and you want to add to it, you might do the following:
+
+* Create a [Gist like this](https://gist.github.com/gdude2002/426a27a7e0593e7564b14ad1df8d1d4b)
+* Run the `section` command with your Gist: `!section gist:426a27a7e0593e7564b14ad1df8d1d4b`
+* Run the `update` command
+
+This will give you the following:
+
+![](https://cdn.discordapp.com/attachments/201529692979855360/330426734484652045/unknown.png)
+
+## Commands
+
+Note that all commands must be prefixed. The default prefix is `!` (which may be changed on a per-server basis), but you can also mention the bot instead. [See here for an example of both](https://dl.dropboxusercontent.com/s/uo36gouq82gnizc/Discord_2017-07-01_14-54-06.png).
+
+* `config [option] [value]`: View or change the configuration for the current server.
+    * Omit both arguments to get an overview of the server's settings.
+    * Give an option but omit the value to get information on that setting and what it does.
+* `create <section type> "<section name>"`: Create a new section - see the next wiki page for a list of supported types and how they work.
+* `help`: If you lose your way, you can find it using this command.
+* `remove "<section name>"`: Remove a section by name
+* `section <command> "<section name>" [data ...]`: Run a section-specific command - see the next wiki page for more info on this.
+* `setup <channel ID>`: Set which channel InfoBot should manage.
+* `update`: Recreate all the messages in the information channel, taking all changes into account.
+
+---
+
+[[&lt;- Usage|usage]] | [Home](https://github.com/gdude2002/InfoBot/wiki) | [[Sections ->|sections]]
