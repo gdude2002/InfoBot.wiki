@@ -1,4 +1,4 @@
-[[<- About|about]] | [Home](https://github.com/gdude2002/InfoBot/wiki) | [[Usage ->|usage]]
+[[\<- About|about]] | [Home](https://github.com/gdude2002/InfoBot/wiki) | [[Usage ->|usage]]
 
 ---
 
@@ -12,4 +12,4 @@ To avoid spamming the information channel, the bot does not update the informati
 
 ---
 
-[[<- About|about]] | [Home](https://github.com/gdude2002/InfoBot/wiki) | [[Usage ->|usage]]
+[[\<- About|about]] | [Home](https://github.com/gdude2002/InfoBot/wiki) | [[Usage ->|usage]]
