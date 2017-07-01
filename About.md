@@ -1,3 +1,6 @@
+[Home](https://github.com/gdude2002/InfoBot/wiki) | [[How it works ->|workings]]
+---
+
 # What is InfoBot?
 
 Infobot is a bot designed for servers that have a semi-static information channel that provides essential information for users - for example, channels containing sets of rules, FAQs, useful links, channel lists, and general information.
