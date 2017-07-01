@@ -8,5 +8,7 @@ InfoBot uses a section-based model to generate the content of the information ch
 
 InfoBot can be a little daunting to work with at first - but once you've played around with it, we think it's quite useful. If you have specific requirements or suggestions, feel free to [open a ticket](https://github.com/gdude2002/InfoBot/issues)!
 
+Please note that InfoBot is designed for servers with only one information channel. If this doesn't work for you, let us know!
+
 ---
 [Home](https://github.com/gdude2002/InfoBot/wiki) | [[How it works ->|workings]]
