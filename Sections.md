@@ -33,8 +33,8 @@ This section allows you to simply add blocks of Markdown. Whatever you like. It'
 Indexes are simply numbers that refer to specific blocks, in order from first to last. Note that indexes start at `1`, not `0` (as some programmers may expect).
 
 * `add "<section text>"`: Add a block of Markdown-formatted text to the section, to be displayed verbatim
-* `swap <index> <index>`: Swap two blocks with each other.
 * `remove <index>`: Remove a block of Markdown
+* `swap <index> <index>`: Swap two blocks with each other.
 
 ### Frequently Asked Questions
 
@@ -46,7 +46,8 @@ This section allows you to add Q&A-style questions and answers to your informati
 
 * `add "<question>" "<answer>"`: Add a question and its answer to the section. This will **not** overwrite an existing question, and will give an error instead.
 * `set "<question>" "<answer>"`: Set a question to an answer, adding it if it doesn't exist and **overwriting the answer if it does**.
-* `remove <question>`: Remove a question from the section.
+* `remove "<question>"`: Remove a question from the section.
+* `swap "<question>" "<question>"`: Swap the positions of two questions with each other
 
 ### Lists
 
@@ -67,8 +68,11 @@ Each list type displays items in a different way, although both may be customize
 Indexes are simply numbers that refer to specific blocks, in order from first to last. Note that indexes start at `1`, not `0` (as some programmers may expect).
 
 * `add "<item text>"`: Add a list item
-* `swap <index> <index>`: Swap two list items with each other
 * `remove <index>`: Remove a list item
+* `swap <index> <index>`: Swap two list items with each other
+* `template "[new template]"`
+    * Omit a new template to retrieve the current one
+    * include a new template to use that to render items in the future - use the formats given above
 
 ---
 
