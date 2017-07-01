@@ -72,7 +72,7 @@ Indexes are simply numbers that refer to specific blocks, in order from first to
 * `swap <index> <index>`: Swap two list items with each other
 * `template "[new template]"`
     * Omit a new template to retrieve the current one
-    * include a new template to use that to render items in the future - use the formats given above
+    * Include a new template to use that to render items in the future - use the formats given above
 
 ---
 
