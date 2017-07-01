@@ -7,4 +7,6 @@ This wiki serves as user documentation for InfoBot. If you're a developer, pleas
 * [[What is InfoBot?|about]]
 * [[How it works|workings]]
 * [[Usage|usage]]
+* [[Commands|commands]]
+* [[Sections|sections]]
 * [[Tips|tips]]
