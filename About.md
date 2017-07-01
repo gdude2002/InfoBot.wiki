@@ -10,7 +10,7 @@ The main problem with large channels of this type is adding information in the m
 
 InfoBot uses a section-based model to generate the content of the information channel for you. There are multiple types of section, and each may be configured individually for your needs.
 
-InfoBot can be a little daunting to work with at first - but once you've played around with it, we think it's quite useful. If you have specific requirements or suggestions, feel free to [open a ticket](https://github.com/gdude2002/InfoBot/issues)!
+InfoBot can be a little daunting to work with at first — but once you've played around with it, we think it's quite useful. If you have specific requirements or suggestions, feel free to [open a ticket](https://github.com/gdude2002/InfoBot/issues)!
 
 Please note that InfoBot is designed for servers with only one information channel. If this doesn't work for you, let us know!
 
