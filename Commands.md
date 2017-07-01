@@ -7,7 +7,7 @@
 When you're working with the bot, you will exclusively be using the commands below. Please take note of the following points when doing so:
 
 * Command arguments are split by spaces, but you can override this by including `"quotes"`. If you have an argument that includes spaces, `"you can surround it with quotes"` and the quoted part will become a single argument.
-* Note that all commands must be prefixed. The default prefix is `!` (which may be changed on a per-server basis), but you can also mention the bot instead. [See here for an example of both](https://dl.dropboxusercontent.com/s/uo36gouq82gnizc/Discord_2017-07-01_14-54-06.png).
+* Note that all commands must be prefixed. The default prefix is `!` (which may be changed on a per-server basis), but you can also mention the bot instead. [See here for an example of both](https://dl.dropboxusercontent.com/s/uo36gouq82gnizc/Discord_2017-07-01_14-54-06.png). You may optionally add a space after the prefix if you feel it fits your server better.
 * In the command list below, optional arguments are surrounded with `[square brackets]`, while required arguments are surrounded with `<angle brackets>`.
 
 ## Using Gists for command arguments
