@@ -1,4 +1,4 @@
-[[&lt;- How it works|workings]] | [Home](https://github.com/gdude2002/InfoBot/wiki) | [[Commands ->|commands]]
+[[← How it works|workings]] | [Home](https://github.com/gdude2002/InfoBot/wiki) | [[Commands →|commands]]
 
 ---
 
@@ -20,4 +20,4 @@ If you need to modify the info channel later, you can do so with the commands av
 
 ---
 
-[[&lt;- How it works|workings]] | [Home](https://github.com/gdude2002/InfoBot/wiki) | [[Commands ->|commands]]
+[[← How it works|workings]] | [Home](https://github.com/gdude2002/InfoBot/wiki) | [[Commands →|commands]]
