@@ -1,4 +1,4 @@
-[[\<- About|about]] | [Home](https://github.com/gdude2002/InfoBot/wiki) | [[Usage ->|usage]]
+[[&lt;- About|about]] | [Home](https://github.com/gdude2002/InfoBot/wiki) | [[Usage ->|usage]]
 
 ---
 
@@ -10,6 +10,8 @@ Each time a channel update is requested, InfoBot deletes **all** of the messages
 
 To avoid spamming the information channel, the bot does not update the information channel automatically. This allows you to make various changes to your sections before updating your channel with all of those changes at once.
 
+InfoBot is managed exclusively via a set of commands designed for server staff only.
+
 ---
 
-[[\<- About|about]] | [Home](https://github.com/gdude2002/InfoBot/wiki) | [[Usage ->|usage]]
+[[&lt;- About|about]] | [Home](https://github.com/gdude2002/InfoBot/wiki) | [[Usage ->|usage]]
