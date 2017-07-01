@@ -46,7 +46,7 @@ This will give you the following:
 * `create <section type> "<section name>"`: Create a new section - see the next wiki page for a list of supported types and how they work.
 * `help`: If you lose your way, you can find it using this command.
 * `remove "<section name>"`: Remove a section by name
-* `section <command> "<section name>" [data ...]`: Run a section-specific command - see the next wiki page for more info on this.
+* `section "<section name>" <command> [data ...]`: Run a section-specific command - see the next wiki page for more info on this.
 * `setup <channel ID>`: Set which channel InfoBot should manage.
 * `update`: Recreate all the messages in the information channel, taking all changes into account.
 
