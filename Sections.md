@@ -1,4 +1,4 @@
-[[&lt;- Commands|commands]] | [Home](https://github.com/gdude2002/InfoBot/wiki) | [[Tips ->|tips]]
+[[&lt;- Commands|commands]] | [Home](https://github.com/gdude2002/InfoBot/wiki)
 
 ---
 
@@ -72,4 +72,4 @@ Indexes are simply numbers that refer to specific blocks, in order from first to
 
 ---
 
-[[&lt;- Commands|commands]] | [Home](https://github.com/gdude2002/InfoBot/wiki) | [[Tips ->|tips]]
+[[&lt;- Commands|commands]] | [Home](https://github.com/gdude2002/InfoBot/wiki)
