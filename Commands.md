@@ -7,6 +7,7 @@
 When you're working with the bot, you will exclusively be using the commands below. Please take note of the following points when doing so:
 
 * Command arguments are split by spaces, but you can override this by including `"quotes"`. If you have an argument that includes spaces, `"you can surround it with quotes"` and the quoted part will become a single argument.
+* Note that all commands must be prefixed. The default prefix is `!` (which may be changed on a per-server basis), but you can also mention the bot instead. [See here for an example of both](https://dl.dropboxusercontent.com/s/uo36gouq82gnizc/Discord_2017-07-01_14-54-06.png).
 * In the command list below, optional arguments are surrounded with `[square brackets]`, while required arguments are surrounded with `<angle brackets>`.
 
 ## Using Gists for command arguments
@@ -37,8 +38,6 @@ This will give you the following:
 ![](https://cdn.discordapp.com/attachments/201529692979855360/330426734484652045/unknown.png)
 
 ## Commands
-
-Note that all commands must be prefixed. The default prefix is `!` (which may be changed on a per-server basis), but you can also mention the bot instead. [See here for an example of both](https://dl.dropboxusercontent.com/s/uo36gouq82gnizc/Discord_2017-07-01_14-54-06.png).
 
 * `config [option] [value]`: View or change the configuration for the current server.
     * Omit both arguments to get an overview of the server's settings.
