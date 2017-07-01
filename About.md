@@ -1,4 +1,4 @@
-[Home](https://github.com/gdude2002/InfoBot/wiki) | [[How it works ->|workings]]
+[Home](https://github.com/gdude2002/InfoBot/wiki) | [[How it works →|workings]]
 
 ---
 
@@ -16,4 +16,4 @@ Please note that InfoBot is designed for servers with only one information chann
 
 ---
 
-[Home](https://github.com/gdude2002/InfoBot/wiki) | [[How it works ->|workings]]
+[Home](https://github.com/gdude2002/InfoBot/wiki) | [[How it works →|workings]]
