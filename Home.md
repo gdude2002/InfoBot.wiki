@@ -9,4 +9,3 @@ This wiki serves as user documentation for InfoBot. If you're a developer, pleas
 * [[Usage|usage]]
 * [[Commands|commands]]
 * [[Sections|sections]]
-* [[Tips|tips]]
