@@ -49,6 +49,7 @@ This will give you the following:
 * `remove "<section name>"`: Remove a section by name
 * `section "<section name>" <command> [data ...]`: Run a section-specific command - see the next wiki page for more info on this.
 * `setup <channel ID>`: Set which channel InfoBot should manage.
+* `swap "<section name>" "<section name>"`: Swap the position of two sections with each other.
 * `update`: Recreate all the messages in the information channel, taking all changes into account.
 
 ---
