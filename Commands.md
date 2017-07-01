@@ -19,7 +19,7 @@ For longer commands, you may find it easier to upload some of your arguments to 
 Note that you may only use one gist per command, and it must be the last argument. Each file in your gist is taken (in order) as a separate argument to the command. If you neglect to adhere to this, your request for a gist will end up in your command verbatim instead.
 
 Note that this will use the truncated content of the files you upload - if the files are larger than 1 MiB, then only the
-first MiB will be used - but Discord has a limit of 1,000 characters per message anyway, so you shouldn't hit that.
+first MiB will be used - but Discord has a limit of 2,000 characters per message anyway, so you shouldn't hit that.
 
 Here's how it works:
 
