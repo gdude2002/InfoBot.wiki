@@ -24,7 +24,7 @@ Each section has its own set of commands for modification. You can access these 
 
 ### Freeform Text
 
-This section allows you to simply add blocks of Markdown. Whatever you like. It's up to you! Each block of data must be less than 1000 characters long, though (the length of a Discord message).
+This section allows you to simply add blocks of Markdown. Whatever you like. It's up to you! Each block of data must be less than 2000 characters long, though (the length of a Discord message).
 
 **Types**: `text`
 
@@ -38,7 +38,7 @@ Indexes are simply numbers that refer to specific blocks, in order from first to
 
 ### Frequently Asked Questions
 
-This section allows you to add Q&A-style questions and answers to your information channel. The question and answer must be less than 1000 characters long (the length of a Discord message).
+This section allows you to add Q&A-style questions and answers to your information channel. The question and answer must be less than 2000 characters long (the length of a Discord message).
 
 **Types**: `faq`
 
