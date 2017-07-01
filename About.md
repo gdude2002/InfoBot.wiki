@@ -4,9 +4,9 @@
 
 # What is InfoBot?
 
-Infobot is a bot designed for servers that have a semi-static information channel that provides essential information for users - for example, channels containing sets of rules, FAQs, useful links, channel lists, and general information.
+Infobot is a bot designed for servers that have a semi-static information channel that provides essential information for users, for example, channels containing sets of rules, FAQs, useful links, channel lists, and general information.
 
-The main problem with large channels of this type is adding information in the middle of a stack of messages - to do this manually, you have to delete all of the messages after that point and repost them after you've added your new information. Naturally, this is a pain at best.
+The main problem with large channels of this type is adding information in the middle of a stack of messages — to do this manually, you have to delete all of the messages after that point and repost them after you've added your new information. Naturally, this is a pain at best.
 
 InfoBot uses a section-based model to generate the content of the information channel for you. There are multiple types of section, and each may be configured individually for your needs.
 
