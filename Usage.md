@@ -4,7 +4,7 @@
 
 # Usage
 
-**Please note**: InfoBot is currently not a public bot. If you'd like to use it, please set up your own copy or, if we know you, you can contact us directly about it.
+**Please note**: InfoBot is currently not a public bot. If you'd like to use it, please set up your own copy or if we know you, you can contact us directly about it.
 
 Once you've got InfoBot up and running on your server, you should set it up.
 
