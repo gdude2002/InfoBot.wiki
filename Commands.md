@@ -1,4 +1,4 @@
-[[&lt;- Usage|usage]] | [Home](https://github.com/gdude2002/InfoBot/wiki) | [[Sections ->|sections]]
+[[← Usage|usage]] | [Home](https://github.com/gdude2002/InfoBot/wiki) | [[Sections →|sections]]
 
 ---
 
@@ -54,4 +54,4 @@ This will give you the following:
 
 ---
 
-[[&lt;- Usage|usage]] | [Home](https://github.com/gdude2002/InfoBot/wiki) | [[Sections ->|sections]]
+[[← Usage|usage]] | [Home](https://github.com/gdude2002/InfoBot/wiki) | [[Sections →|sections]]
