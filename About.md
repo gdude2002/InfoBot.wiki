@@ -1,4 +1,5 @@
 [Home](https://github.com/gdude2002/InfoBot/wiki) | [[How it works ->|workings]]
+
 ---
 
 # What is InfoBot?
