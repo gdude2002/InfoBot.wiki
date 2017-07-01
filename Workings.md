@@ -1,4 +1,4 @@
-[[&lt;- About|about]] | [Home](https://github.com/gdude2002/InfoBot/wiki) | [[Usage ->|usage]]
+[[← About|about]] | [Home](https://github.com/gdude2002/InfoBot/wiki) | [[Usage →|usage]]
 
 ---
 
@@ -14,4 +14,4 @@ InfoBot is managed exclusively via a set of commands designed for server staff o
 
 ---
 
-[[&lt;- About|about]] | [Home](https://github.com/gdude2002/InfoBot/wiki) | [[Usage ->|usage]]
+[[← About|about]] | [Home](https://github.com/gdude2002/InfoBot/wiki) | [[Usage →|usage]]
