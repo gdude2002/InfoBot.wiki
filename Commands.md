@@ -47,13 +47,13 @@ This will give you the following:
 * `create <section type> "<section name>"`: Create a new section - see the next wiki page for a list of supported types and how they work
 * `footer "<section name>" "<data>"`: Set a section footer to be printed after the section content
     * To remove a footer, simply set it to `""`
-* `gist`: Create a new Gist on GitHub containing both a copy of the rendered markdown that would be posted in the info channel, and a set of recreated commands that can be used to replicate it
 * `header "<section name>" "<data>"`: Set a section header to be printed before the section content (but below the underlined heading)
     * To remove a header, simply set it to `""`
 * `help`: If you lose your way, you can find it using this command
 * `remove "<section name>"`: Remove a section by name
 * `section "<section name>" <command> [data ...]`: Run a section-specific command - see the next wiki page for more info on this.
 * `setup <channel ID>`: Set which channel InfoBot should manage.
+* `show`: Upload a text file containing both a copy of the rendered markdown that would be posted in the info channel, and a set of recreated commands that can be used to replicate it
 * `swap "<section name>" "<section name>"`: Swap the position of two sections with each other.
 * `update`: Recreate all the messages in the information channel, taking all changes into account.
 
