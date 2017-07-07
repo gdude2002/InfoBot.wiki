@@ -41,11 +41,15 @@ This will give you the following:
 
 ## Commands
 
-* `config [option] [value]`: View or change the configuration for the current server.
-    * Omit both arguments to get an overview of the server's settings.
-    * Give an option but omit the value to get information on that setting and what it does.
-* `create <section type> "<section name>"`: Create a new section - see the next wiki page for a list of supported types and how they work.
-* `help`: If you lose your way, you can find it using this command.
+* `config [option] [value]`: View or change the configuration for the current server
+    * Omit both arguments to get an overview of the server's settings
+    * Give an option but omit the value to get information on that setting and what it does
+* `create <section type> "<section name>"`: Create a new section - see the next wiki page for a list of supported types and how they work
+* `footer "<section name>" "<data>"`: Set a section footer to be printed after the section content
+    * To remove a footer, simply set it to `""`
+* `header "<section name>" "<data>"`: Set a section header to be printed before the section content (but below the underlined heading)
+    * To remove a header, simply set it to `""`
+* `help`: If you lose your way, you can find it using this command
 * `remove "<section name>"`: Remove a section by name
 * `section "<section name>" <command> [data ...]`: Run a section-specific command - see the next wiki page for more info on this.
 * `setup <channel ID>`: Set which channel InfoBot should manage.
