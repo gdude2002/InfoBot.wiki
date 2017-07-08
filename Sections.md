@@ -67,12 +67,35 @@ Each list type displays items in a different way, although both may be customize
 
 Indexes are simply numbers that refer to specific blocks, in order from first to last. Note that indexes start at `1`, not `0` (as some programmers may expect).
 
-* `add "<item text>"`: Add a list item
+* `add "<item text>" "[item text ...]"`: Add list items
+    * You may specify multiple items and they'll be added in the order you specify them
 * `remove <index>`: Remove a list item
 * `swap <index> <index>`: Swap two list items with each other
 * `template "[new template]"`
     * Omit a new template to retrieve the current one
     * Include a new template to use that to render items in the future - use the formats given above
+
+### URL sections
+
+The URL section allows you to specify the URL of a file containing Markdown. This allows you to, for example, refer to a file hosted on GitHub, which you can update directly before causing an info-channel update.
+
+**Types**: `url`
+
+The following rules are followed when figuring out how the Markdown should be displayed:
+
+1. If your markdown contains two newlines (to denote a paragraph), the markdown is initially split into messages based on this.
+2. Each of these split messages (aside from the last one) has a small piece of unicode added to add a blank line to the bottom of the message.
+3. Each of these now-formatted messages is split at the `1998` character mark to produce a final list of messages to send to Discord.
+    * This currently does not attempt to do this in a readable way by splitting at spaces. Consider this a last-resort safety, and don't rely on it for the display of your text, as it may change at a later date.
+
+Please note that Discord splits onto the next line if there is a single newline in a message. Take note of this when you're designing your Markdown files, as many Markdown renderers do __not__ split onto the next line on a single newline character.
+
+If it takes longer than 30 seconds to connect and retrieve the URL, the bot will time it out.
+
+**Commands**
+
+* `get`: Check what URL is set
+* `set <url>`: Set the URL and check that it works
 
 ---
 
