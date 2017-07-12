@@ -14,6 +14,12 @@ InfoBot can be a little daunting to work with at first — but once you've playe
 
 Please note that InfoBot is designed for servers with only one information channel. If this doesn't work for you, let us know!
 
+# Note functionality
+
+InfoBot now includes a function where one may define a channel for notes. Notes can be posted by users with the "Manage Messages" server permission, and they may be marked as open, resolved or closed.
+
+Check out the [[commands page|commands]] for more info on how this works.
+
 ---
 
 [Home](https://github.com/gdude2002/InfoBot/wiki) | [[How it works →|workings]]
