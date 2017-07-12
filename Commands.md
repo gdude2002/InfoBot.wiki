@@ -6,7 +6,6 @@
 
 When you're working with the bot, you will exclusively be using the commands below. Please take note of the following points when doing so:
 
-* All commands (aside from the `help` command) require the `Manage Server` permission set directly on one of your roles.
 * Command arguments are split by spaces, but you can override this by including `"quotes"`. If you have an argument that includes spaces, `"you can surround it with quotes"` and the quoted part will become a single argument.
 * Note that all commands must be prefixed. The default prefix is `!` (which may be changed on a per-server basis), but you can also mention the bot instead. [See here for an example of both](https://dl.dropboxusercontent.com/s/uo36gouq82gnizc/Discord_2017-07-01_14-54-06.png). 
     * You may optionally add a space after the prefix if you feel it fits your server better, but you don't need to add that in your configuration.
@@ -41,6 +40,12 @@ This will give you the following:
 
 ## Commands
 
+### Available to everyone
+
+* `help`: If you lose your way, you can find it using this command
+
+### "Manage Server" server permission required
+
 * `config [option] [value]`: View or change the configuration for the current server
     * Omit both arguments to get an overview of the server's settings
     * Give an option but omit the value to get information on that setting and what it does
@@ -49,13 +54,23 @@ This will give you the following:
     * To remove a footer, simply set it to `""`
 * `header "<section name>" "<data>"`: Set a section header to be printed before the section content (but below the underlined heading)
     * To remove a header, simply set it to `""`
-* `help`: If you lose your way, you can find it using this command
 * `remove "<section name>"`: Remove a section by name
-* `section "<section name>" <command> [data ...]`: Run a section-specific command - see the next wiki page for more info on this.
-* `setup <channel ID>`: Set which channel InfoBot should manage.
+* `section "<section name>" <command> [data ...]`: Run a section-specific command - see the next wiki page for more info on this
+* `setup <channel ID>`: Set which channel InfoBot should manage
+* `setup-notes <channel ID>`: Set which channel InfoBot should store notes in
 * `show`: Upload a text file containing both a copy of the rendered markdown that would be posted in the info channel, and a set of recreated commands that can be used to replicate it
 * `swap "<section name>" "<section name>"`: Swap the position of two sections with each other.
 * `update`: Recreate all the messages in the information channel, taking all changes into account.
+* `update-notes`: Clear and repost all stored notes into the notes channel
+
+### "Manage Messages" server permission required
+
+* `close <note index>`: Mark a note as closed
+* `note "<note text>"`: Create a note to be placed in the notes channel
+* `note-edit \"<note number>\" \"<text>\"`: Edit the text of a note
+    * The "Manage Server" server permission is required to edit notes posted by other users
+* `resolve <note index>`: Mark a note as resolved
+* `reopen <note index>`: Reopen a closed/resolved note
 
 ---
 
