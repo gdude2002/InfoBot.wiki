@@ -54,6 +54,7 @@ This will give you the following:
     * To remove a footer, simply set it to `""`
 * `header "<section name>" "<data>"`: Set a section header to be printed before the section content (but below the underlined heading)
     * To remove a header, simply set it to `""`
+* `note-delete <note index>`: Delete a note
 * `remove "<section name>"`: Remove a section by name
 * `section "<section name>" <command> [data ...]`: Run a section-specific command - see the next wiki page for more info on this
 * `setup <channel ID>`: Set which channel InfoBot should manage
@@ -67,7 +68,7 @@ This will give you the following:
 
 * `close <note index>`: Mark a note as closed
 * `note "<note text>"`: Create a note to be placed in the notes channel
-* `note-edit \"<note number>\" \"<text>\"`: Edit the text of a note
+* `note-edit "<note index>" "<text>"`: Edit the text of a note
     * The "Manage Server" server permission is required to edit notes posted by other users
 * `resolve <note index>`: Mark a note as resolved
 * `reopen <note index>`: Reopen a closed/resolved note
