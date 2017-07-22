@@ -45,8 +45,9 @@ This section allows you to add Q&A-style questions and answers to your informati
 **Commands**
 
 * `add "<question>" "<answer>"`: Add a question and its answer to the section. This will **not** overwrite an existing question, and will give an error instead.
-* `set "<question>" "<answer>"`: Set a question to an answer, adding it if it doesn't exist and **overwriting the answer if it does**.
 * `remove "<question>"`: Remove a question from the section.
+* `rename "<question>" "<new question>"`: Rename a question that you've previously added
+* `set "<question>" "<answer>"`: Set a question to an answer, adding it if it doesn't exist and **overwriting the answer if it does**.
 * `swap "<question>" "<question>"`: Swap the positions of two questions with each other
 
 ### Lists
@@ -70,6 +71,7 @@ Indexes are simply numbers that refer to specific blocks, in order from first to
 * `add "<item text>" "[item text ...]"`: Add list items
     * You may specify multiple items and they'll be added in the order you specify them
 * `remove <index>`: Remove a list item
+* `set <index> "<data>"`: Replace the data in a particular list item
 * `swap <index> <index>`: Swap two list items with each other
 * `template "[new template]"`
     * Omit a new template to retrieve the current one
